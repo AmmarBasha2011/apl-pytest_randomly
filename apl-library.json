@@ -1,20 +1,20 @@
 {
-  "name": "pytest_randomly",
-  "package": "pytest-randomly",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_randomly — مكتبة pytest_randomly للغة APL للغة APL",
-  "description": "مكتبة pytest_randomly للغة APL. كلمات عربية للغة APL تلف حزمة pytest_randomly.",
-  "entry": "pytest_randomly_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-randomly"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_randomly"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_randomly"
+ "name": "pytest_randomly",
+ "package": "pytest-randomly",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_randomly للغة APL",
+ "description": "مكتبة pytest_randomly للغة APL. كلمات عربية للغة APL تلف حزمة pytest_randomly.",
+ "entry": "pytest_randomly_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-randomly"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_randomly"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_randomly"
 }
